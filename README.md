@@ -1,9 +1,10 @@
 
 # 📄 Docs Mini App
 
-A modern and responsive **document management web application** built with **React and Vite**. The project provides a clean interface for working with documents and is designed with a responsive UI for a smooth user experience.
----
+A modern and responsive **document management web application** built with **React and Vite**. The project provides a clean interface for working with documents and is designed with a responsive UI for a smooth user experience. |
 
+🚀 **[Live Demo](https://docs-mini-app-with-framer.netlify.app/)**
+---
 ## 🚀 Features
 
 * 📑 Modern document management interface
